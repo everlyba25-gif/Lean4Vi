@@ -1,0 +1,6 @@
+{
+  "name": "Lean4Vi — Giải Phẫu Chứng Minh Lean 4",
+  "description": "Nền tảng học chứng minh toán học hình thức Lean 4 bằng tiếng Việt với CodeMirror 6, phân tích biến đổi trạng thái Goal Diff và pipeline AI + SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
